@@ -19,7 +19,7 @@ on:
 
 jobs:
   publish_alpha_release:
-    uses: neongeckocom/.github/.github/workflows/publish_alpha_release.yml@master
+    uses: neongeckocom/.github/.github/workflows/publish_alpha_release.yml@7c311add9f41ad6c154ea6f97cfca8d77d972c5d # master, before 2026-12-30
     secrets:
       PYPI_TOKEN: ${{ secrets.PYPI_TOKEN }}
     with:
